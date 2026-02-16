@@ -23,21 +23,22 @@ Education
 
 Honors and Awards
 ======
-* Graduate Student Award Winner, Southern Economics Association, (2025)
+* Outstanding Teaching Assistant Award, University of Georgia, (2025)
+* Southern Economics Association Graduate Student Session Nominee, University of Georgia, (2025)
 * Graduate School  Travel Grant Awardee, University of Georgia, (2024) 
 * Taylor Medalist, University of Mississippi, (2021)
 * Department Prize for Top Economics Student, University of Mississippi, (2021)
 
- Confrence Presentaions
+ Conference Presentations
 ======
-* Southern Economic Association Meetings (2024, 2025) 
-* American Society of Health Economists Emerging Scholars Session (2025)
+* Southern Economic Association Meetings, (2024, 2025) 
+* American Society of Health Economists Emerging Scholars Session, (2025)
 * Atlanta/Athens Health Economists: Job Candidate Conference, (2025)
   
 Coding Skills
 ======
 * R (Advanced)
-* MatLab (Advanced)
+* MATLAB (Advanced)
 * Python (Intermediate)
 
   
