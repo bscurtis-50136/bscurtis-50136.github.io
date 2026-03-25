@@ -28,7 +28,7 @@ Rural hospitals face financial constraints that hinder investment in new medical
 ---
 
 
-[Investing in Access: The Impact of Hospital Subsidies on Healthcare Supply in Rural Areas](/files/Brad_Curtis_Investing_in_Access.pdf) 
+<!-- [Investing in Access: The Impact of Hospital Subsidies on Healthcare Supply in Rural Areas](/files/Brad_Curtis_Investing_in_Access.pdf) 
 
 <details>
 <summary>Abstract</summary>
@@ -40,6 +40,6 @@ Rural hospitals receive a significant portion of their revenue from government s
 
   -SEA, Health, Education, and Welfare Session (2024)
   
-  -ASHEcon, The Effects of Hospitals and the Healthcare Workforce on Patient Care Session (2025)
+  -ASHEcon, The Effects of Hospitals and the Healthcare Workforce on Patient Care Session (2025) -->
 
 <!-- [PDF](/files/rural_imaging_targeting_curtis.pdf){: .btn .btn--small} -->
