@@ -2,7 +2,7 @@
 title: "Principles of Microeconomics"
 collection: teaching
 type: "Undergraduate"
-permalink: /teaching/murray_metrics
+permalink: /teaching/metrics_murray
 venue: "UGA"
 date: 2025-10-01
 #location: "City, Country"
