@@ -1,8 +1,8 @@
 ---
-title: "Instructor of Record"
+title: "Principles of Microeconomics"
 collection: teaching
-type: "Undergraduate Microeconomics"
-#permalink: /teaching/2014-spring-teaching-1
+type: "Undergraduate"
+permalink: /teaching/murray_metrics
 venue: "UGA"
 date: 2025-10-01
 #location: "City, Country"
